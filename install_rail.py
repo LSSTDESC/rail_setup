@@ -47,7 +47,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
-__version__ = "v1.1.0"
+__version__ = "v1.1.1"
 
 #  --- Modified from install-poetry.py ---
 FOREGROUND_COLORS = {
