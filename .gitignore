@@ -211,3 +211,7 @@ __marimo__/
 
 # VS Code
 .vscode/
+
+# conda files
+/conda-*-py3.*.lock
+/environment-3.*.yml
